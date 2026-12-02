@@ -37,3 +37,13 @@ one (reproducible from the public tables, same test and direction) and the
 the conclusion — APE beats every baseline with large effect sizes at α = 0.05.
 The RQ2 and RQ4 inputs are wF1 and reproduce the paper's statistics essentially
 exactly.
+
+## Revision additions (TOSEM major revision)
+
+| Script | Purpose |
+|---|---|
+| `rq3_lmm.py` | RQ3 as a linear mixed-effects model (random intercept per trajectory), with Spearman correlations and VIF, an iteration-adjusted model, a lag model for consecutive-prompt dependence, and a terminal-prompt OLS check. Input layout: `templates/prompts_log_template.csv`. Run: `python -m analysis.rq3_lmm prompts_log.csv --out rq3_out` (needs `statsmodels`). |
+| `ablation_stats.py` | Builds the ablation tables (A0–A3 and PE2) from a CSV of real runs, with paired Wilcoxon tests against A0 and Holm correction per metric. Run: `python analysis/ablation_stats.py runs.csv --out ablation_out`. |
+| `revision/` | Recomputation of the accuracy tables, RQ1 with GEPA, and RQ2 with exact Friedman tests; see `revision/README.md`. |
+
+The GEPA baseline itself is in `../baselines/gepa/`.
