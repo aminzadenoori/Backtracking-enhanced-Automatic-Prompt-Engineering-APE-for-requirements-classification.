@@ -1,0 +1,2 @@
+Functional: what the system should do.
+Non-Functional: how well the system should do it.

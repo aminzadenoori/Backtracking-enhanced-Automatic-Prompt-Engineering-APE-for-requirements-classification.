@@ -259,3 +259,15 @@ repository URL in `docs/tool_subsection.tex` with this repo's final URL.
 ## License
 
 MIT - see [LICENSE](LICENSE).
+
+---
+
+## Revision additions
+
+Code added for the TOSEM major revision:
+
+- [`baselines/gepa`](baselines/gepa): GEPA as a second APE baseline, run under the same protocol and a matched budget.
+- [`analysis/rq3_lmm.py`](analysis/rq3_lmm.py): RQ3 mixed-effects analysis with feature correlations, VIF and iteration control.
+- [`analysis/ablation_stats.py`](analysis/ablation_stats.py): ablation tables and tests from run logs.
+- [`analysis/revision`](analysis/revision): recomputed result tables, RQ1 with GEPA, RQ2 exact Friedman tests and power.
+- [`scripts/make_fig_wf1.py`](scripts/make_fig_wf1.py): weighted-F1 comparison figure across the seven strategies.
